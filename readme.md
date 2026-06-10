@@ -56,7 +56,7 @@ git clone https://github.com/lavishlohiya/personal-finance-tracker.git
 2. Move to the project folder
 
 ```bash
-cd personal-finance-tracker-api
+cd personal-finance-tracker
 ```
 
 3. Install dependencies

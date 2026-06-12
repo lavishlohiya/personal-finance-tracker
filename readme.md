@@ -74,7 +74,6 @@ npm install
 ```env
 DB_PORT=
 DB_HOST=
-DB_NAME=
 DB_DATABASE=
 DB_USER=
 DB_PASSWORD=

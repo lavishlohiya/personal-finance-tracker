@@ -72,9 +72,10 @@ npm install
 ## Environment Variables
 
 ```env
-PORT=
+DB_PORT=
 DB_HOST=
 DB_NAME=
+DB_DATABASE=
 DB_USER=
 DB_PASSWORD=
 JWT_SECRET=
